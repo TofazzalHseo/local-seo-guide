@@ -1,4 +1,3 @@
-
 Welcome to the **Local SEO Guide** repository 🚀  
 I created this guide to help **local businesses, startups, and developers** optimize their websites for Google Search & Maps visibility.  
 
